@@ -24,5 +24,5 @@ __```getWl()```__ - Returns the latest angular velocity of the left wheel.
 
 __```getWr()```__ - Returns the latest angular velocity of the right wheel.  
 
-__```getTheta()```__ - Returns the latest position angle estimate. Theta is measured from the x-axis to the center of the robot.  
-Theta is  taken to be zero before the robot starts moving. 
+__```getTheta()```__ - Returns the latest position angle estimate. Theta is measured from the x-axis to the center of the robot. Theta is  taken to be zero before the robot starts moving. 
+
