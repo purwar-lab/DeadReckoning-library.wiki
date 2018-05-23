@@ -26,3 +26,4 @@ __```getWr()```__ - Returns the latest angular velocity of the right wheel.
 
 __```getTheta()```__ - Returns the latest position angle estimate. Theta is measured from the x-axis to the center of the robot. Theta is  taken to be zero before the robot starts moving. 
 
+![diagram](https://raw.githubusercontent.com/jaean123/DeadReckoning-library/master/diagram.png)
