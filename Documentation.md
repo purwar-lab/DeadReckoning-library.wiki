@@ -4,6 +4,8 @@ This library uses dead reckoning on a differential drive Arduino robot with enco
 The main limiation is that this library only uses wheel encoder data and assumes no wheel slipage. 
 It is useful in scenarious where wheel slipage is unlikely such as a robot toy moving on a hard surface.
 
+There is no need to worry when the left and right encoder tick counts overflow. The program handles overflowing by taking account the previous time stamp. If overflow is detected, correction is automatically taken.
+
 # Classes and Methods
 ### DeadReckoner class
 __```DeadReckoner(volatile int *leftTicks, volatile int *rightTicks, int ticksPerRev, double radius, double length)```__
@@ -16,7 +18,6 @@ __```DeadReckoner(volatile int *leftTicks, volatile int *rightTicks, int ticksPe
 __```computePosition()```__ - Compute the estimates of angular velocity of wheels and position of robot.  
 
 __```getX()```__ - Returns the x coordinate of the latest position estimate.  
-
 
 __```getY()```__ - Returns the y coordinate of the latest position estimate.  
 
