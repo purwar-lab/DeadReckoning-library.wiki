@@ -4,6 +4,8 @@ This library uses dead reckoning on a differential drive Arduino robot with enco
 The main limiation is that this library only uses wheel encoder data and assumes no wheel slipage. 
 It is useful in scenarious where wheel slipage is unlikely such as a robot toy moving on a hard surface.
 
+Example code: https://github.com/jaean123/DeadReckoning-library/blob/master/examples/dead-reckoning-basic/dead-reckoning-basic.ino
+
 # Classes and Methods
 ### DeadReckoner class
 __```DeadReckoner(volatile unsigned int *leftTicks, volatile unsigned int *rightTicks, int ticksPerRev, double radius, double length)```__
