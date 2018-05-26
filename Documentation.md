@@ -14,7 +14,7 @@ __```DeadReckoner(volatile unsigned int *leftTicks, volatile unsigned int *right
 * radius: Radius of the wheel.
 * length: length from the center of the left wheel to the right wheel.
 
-__```computePosition()```__ - Compute the estimates of angular velocity of wheels and position of robot.  
+__```void computePosition()```__ - Compute the estimates of angular velocity of wheels and position of robot.  
 
 __```double getX()```__ - Returns the x coordinate of the latest position estimate.  
 
