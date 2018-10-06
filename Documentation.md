@@ -12,7 +12,6 @@ https://github.com/jaean123/DeadReckoning-library/blob/master/examples/dead-reck
 
 # DeadReckoner class
 __```DeadReckoner(volatile unsigned long *leftTicks, volatile unsigned long *rightTicks, int ticksPerRev, double radius, double length)```__
-* Future update: when overflow is detected for left and right encoder count, library takes corrective action automatically by taking into account the previous left and right encoder counts.
 * leftTicks: Pointer to total number of encoder ticks for left wheel.
 * rightTicks: Pointer to total number of encoder ticks for right wheel. 
 * ticksPerRev: Number of encoder ticks per revolution of wheel.
