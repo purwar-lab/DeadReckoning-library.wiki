@@ -1,0 +1,2 @@
+For implementation details, refer to [this](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/16311/www/s07/labs/NXTLabs/Lab%203.html) page.
+The library does not implement dead reckoning exactly according to that page, but is very close.
