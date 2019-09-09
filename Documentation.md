@@ -6,6 +6,7 @@ It is useful in scenarious where wheel slipage is unlikely such as a robot toy m
 
 For more information on dead reckoning using encoders:
 https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/16311/www/s07/labs/NXTLabs/Lab%203.html
+The equations and math behind dead-reckoning are from that resource.
 
 Example code:  
 https://github.com/jaean123/DeadReckoning-library/blob/master/examples/dead-reckoning-basic/dead-reckoning-basic.ino
