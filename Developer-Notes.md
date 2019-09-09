@@ -1,2 +1,0 @@
-For implementation details, refer to [this](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/16311/www/s07/labs/NXTLabs/Lab%203.html) page.
-The equations and math behind dead-reckoning has been borrowed from that resource. 
